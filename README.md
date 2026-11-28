@@ -1,4 +1,4 @@
-# NetFlowPilot 1.0
+# NetFlowPilot
 
 Компактная Windows-оболочка с системным треем и автопилотом для автоматизации работы **Zapret** и **TG WS Proxy**.
 

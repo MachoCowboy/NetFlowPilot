@@ -1,0 +1,117 @@
+================================================================================
+NetFlowPilot v1.0 — Third-Party Licenses and Legal Notices
+================================================================================
+
+NetFlowPilot is an independent, closed-source Windows automation wrapper and
+GUI manager. NetFlowPilot does NOT modify the binaries or source code of the
+third-party open-source tools it manages. All third-party tools are downloaded
+unmodified from their official repositories and executed as separate processes.
+
+--------------------------------------------------------------------------------
+1. Flowseal/zapret-discord-youtube
+   Repository: https://github.com/Flowseal/zapret-discord-youtube
+   License: MIT License
+--------------------------------------------------------------------------------
+MIT License
+
+Copyright (c) Flowseal
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+2. Flowseal/tg-ws-proxy
+   Repository: https://github.com/Flowseal/tg-ws-proxy
+   License: MIT License
+--------------------------------------------------------------------------------
+MIT License
+
+Copyright (c) Flowseal
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+3. bol-van/zapret
+   Repository: https://github.com/bol-van/zapret
+   License: MIT License
+--------------------------------------------------------------------------------
+MIT License
+
+Copyright (c) bol-van
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+4. WinDivert (by basil00)
+   Repository: https://github.com/basil00/WinDivert
+   License: GNU Lesser General Public License v3.0 (LGPLv3) /
+            GNU General Public License v2.0 (GPLv2) (Dual-licensed)
+--------------------------------------------------------------------------------
+WinDivert binaries (WinDivert.dll, WinDivert64.sys, etc.) are distributed
+unmodified as part of the official zapret release and are NOT statically linked
+into NetFlowPilot.
+
+Copyright (C) basil00
+
+WinDivert is dual-licensed under the GNU Lesser General Public License (LGPL)
+version 3 and the GNU General Public License (GPL) version 2.
+You may obtain the full source code and full license texts at:
+  - Source code: https://github.com/basil00/WinDivert
+  - LGPL v3.0:   https://www.gnu.org/licenses/lgpl-3.0.txt
+  - GPL v2.0:    https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+
+--------------------------------------------------------------------------------
+5. DISCLAIMER OF WARRANTY (NetFlowPilot)
+--------------------------------------------------------------------------------
+NetFlowPilot IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF
+OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

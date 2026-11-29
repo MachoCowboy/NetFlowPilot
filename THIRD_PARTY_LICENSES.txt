@@ -1,5 +1,5 @@
 ================================================================================
-NetFlowPilot v1.0 — Third-Party Licenses and Legal Notices
+NetFlowPilot — Third-Party Licenses and Legal Notices
 ================================================================================
 
 NetFlowPilot is an independent, closed-source Windows automation wrapper and
